@@ -1,0 +1,6 @@
+{
+  "name": "PT. Billion Ocean Shipping",
+  "description": "Official Corporate Profile and Services Portal for PT. Billion Ocean Shipping - Indonesian Maritime Logistics & Ship Operator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
